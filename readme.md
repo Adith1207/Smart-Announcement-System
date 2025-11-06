@@ -21,6 +21,12 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 
 - ⚡ Efficient Communication — Serial communication between STM32 and ESP8266
 
+## 🧩 Hardware Components:
 
-## 🧩 Hardware Components: 
-
+| Component                     | Description                                     |
+| ----------------------------- | ----------------------------------------------- |
+| **STM32 Nucleo-F401RE**       | Main microcontroller for system control         |
+| **ESP8266 Wi-Fi Module**      | Hosts the web dashboard and logs announcements  |
+| **16x2 LCD Display**          | Displays announcement details and system status |
+| **1W Speaker + Amplifier**    | Outputs the audio announcements                 |
+| **Breadboard & Jumper Wires** | Circuit assembly and prototyping                |
