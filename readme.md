@@ -52,3 +52,13 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 4. Upon receiving a command, the STM32 triggers the audio playback and updates the LCD display with relevant details.
 
 5. The ESP8266 also logs each announcement on the web interface, making it easy to view past activity.
+
+## 🔮 Future Improvements:
+
+- Cloud integration for real-time remote access
+
+- Voice-to-text announcements
+
+- Scheduling and automated reminders
+
+- Integration with IoT notification systems (e.g., MQTT or Firebase)
