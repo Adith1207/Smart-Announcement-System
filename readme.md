@@ -30,3 +30,6 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 | **16x2 LCD Display**          | Displays announcement details and system status |
 | **1W Speaker + Amplifier**    | Outputs the audio announcements                 |
 | **Breadboard & Jumper Wires** | Circuit assembly and prototyping                |
+
+## 💻 Software Tools:
+
