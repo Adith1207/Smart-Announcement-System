@@ -66,3 +66,9 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 - Scheduling and automated reminders
 
 - Integration with IoT notification systems (e.g., MQTT or Firebase)
+
+## 🙌 Credits:
+
+Developed by **Adith**, **Karthik**, and **Pooja Shree**
+
+A project built to bridge technology and communication — one smart announcement at a time.
