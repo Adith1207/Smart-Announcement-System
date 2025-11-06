@@ -53,6 +53,10 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 
 5. The ESP8266 also logs each announcement on the web interface, making it easy to view past activity.
 
+## System Block Diagram:
+
+![alt text](image.png)
+
 ## 🔮 Future Improvements:
 
 - Cloud integration for real-time remote access
