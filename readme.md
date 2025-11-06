@@ -9,14 +9,18 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 
 ## Key Features :
 
-🌐 Web Dashboard Control — Manage announcements remotely via ESP8266-hosted webpage
+- 🌐 Web Dashboard Control — Manage announcements remotely via ESP8266-hosted webpage
 
-📜 Announcement Log — Keeps track of all broadcasted announcements with timestamps
+- 📜 Announcement Log — Keeps track of all broadcasted announcements with timestamps
 
-🔊 STM32 Audio Control — Uses STM32 Nucleo-F401RE for playback control and coordination
+- 🔊 STM32 Audio Control — Uses STM32 Nucleo-F401RE for playback control and coordination
 
-🖥️ LCD Display — Displays announcement status and message title
+- 🖥️ LCD Display — Displays announcement status and message title
 
-🎛️ Amplified Audio Output — 1W speaker + amplifier for clear and audible announcements
+- 🎛️ Amplified Audio Output — 1W speaker + amplifier for clear and audible announcements
 
-⚡ Efficient Communication — Serial communication between STM32 and ESP8266
+- ⚡ Efficient Communication — Serial communication between STM32 and ESP8266
+
+
+## 🧩 Hardware Components: 
+
