@@ -40,3 +40,15 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 - Embedded C – Programming language used for STM32 firmware
 
 - (Optional) Audacity / Audio Tools – For preparing audio clips
+
+## ⚙️ Working Principle:
+
+1. The ESP8266 hosts a local web server accessible via Wi-Fi.
+
+2. A user logs into the web dashboard to trigger announcements remotely.
+
+3. The STM32 Nucleo board receives command data from the ESP8266 via serial communication.
+
+4. Upon receiving a command, the STM32 triggers the audio playback and updates the LCD display with relevant details.
+
+5. The ESP8266 also logs each announcement on the web interface, making it easy to view past activity.
