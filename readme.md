@@ -33,3 +33,10 @@ The concept was inspired by observing inefficiencies in our college’s conventi
 
 ## 💻 Software Tools:
 
+- STM32CubeIDE – For code development, debugging, and peripheral setup
+
+- Keil µVision IDE – For additional testing and firmware validation
+
+- Embedded C – Programming language used for STM32 firmware
+
+- (Optional) Audacity / Audio Tools – For preparing audio clips
