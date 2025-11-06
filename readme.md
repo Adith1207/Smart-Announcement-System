@@ -8,3 +8,15 @@ Unlike existing systems that rely on manual triggering or physical switches, thi
 The concept was inspired by observing inefficiencies in our college’s conventional announcement system — prompting the creation of a smarter, automated, and connected alternative.
 
 ## Key Features :
+
+🌐 Web Dashboard Control — Manage announcements remotely via ESP8266-hosted webpage
+
+📜 Announcement Log — Keeps track of all broadcasted announcements with timestamps
+
+🔊 STM32 Audio Control — Uses STM32 Nucleo-F401RE for playback control and coordination
+
+🖥️ LCD Display — Displays announcement status and message title
+
+🎛️ Amplified Audio Output — 1W speaker + amplifier for clear and audible announcements
+
+⚡ Efficient Communication — Serial communication between STM32 and ESP8266
